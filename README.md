@@ -4,6 +4,9 @@ Personal portfolio of **Ryan Alves**, a software developer focused on **AI & Mac
 Bilingual (**pt-BR / en**), statically generated and deployed on Vercel.
 
 <p>
+  <a href="https://github.com/RyanAlvesQ/professional_portfolio/actions/workflows/ci.yml">
+    <img alt="CI" src="https://github.com/RyanAlvesQ/professional_portfolio/actions/workflows/ci.yml/badge.svg">
+  </a>
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-16-000000?logo=next.js&logoColor=white">
   <img alt="React" src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white">
@@ -75,6 +78,46 @@ Open <http://localhost:3000> — it redirects to `/pt` (the default locale).
 | `npm run start`     | Serve the production build      |
 | `npm run lint`      | Run ESLint                      |
 | `npm run typecheck` | Type-check with `tsc --noEmit`  |
+| `npm test`          | Unit tests (Vitest)             |
+| `npm run test:e2e`  | End-to-end tests (Playwright)   |
+| `npm run verify`    | lint + typecheck + unit + build |
+
+---
+
+## Testing & CI/CD
+
+Every push and pull request to `main` runs the **CI** pipeline
+(`.github/workflows/ci.yml`). A red pipeline never reaches production.
+
+**Unit tests (Vitest)** — guard the data that drives the site:
+
+- `messages/pt.json` and `messages/en.json` keep **full key parity**, with no empty
+  values and matching ICU placeholders.
+- Projects and coursework have unique ids, descriptions in **both** locales, and only
+  valid `https` links.
+- The résumé PDFs really exist in `public/cv/` and start with the `%PDF` magic number,
+  so the download button can never 404.
+
+**End-to-end tests (Playwright)** — drive the real production build:
+
+- Locale negotiation: `/` sends a `pt-BR` browser to `/pt`, an `en-US` browser to `/en`,
+  and anything unsupported to the default locale.
+- `<html lang>`, `hreflang` alternates, `sitemap.xml` and `robots.txt`.
+- Every project and course in `content/` actually renders, stars included.
+- **No horizontal scroll** at 320 / 375 / 768 / 1024 / 1440 / 1920 px.
+- The mobile menu toggles `aria-expanded`; every image has `alt`; every external link
+  carries `rel="noopener noreferrer"`.
+
+Run the whole thing locally:
+
+```bash
+npm run verify        # lint + types + unit tests + build
+npm run build && npm run test:e2e
+```
+
+**CD** — `.github/workflows/deploy.yml` deploys to Vercel **only after CI passes** on
+`main`. It stays inactive until the `VERCEL_TOKEN`, `VERCEL_ORG_ID` and
+`VERCEL_PROJECT_ID` repository secrets are added.
 
 ---
 
