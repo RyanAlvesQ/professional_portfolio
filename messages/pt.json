@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "title": "Ryan Alves — Desenvolvedor de Software & IA",
+    "description": "Portfólio de Ryan Alves, desenvolvedor de software com foco em inteligência artificial, machine learning e aplicações web full-stack. Projetos, tecnologias e contato.",
+    "ogAlt": "Portfólio de Ryan Alves"
+  },
+  "nav": {
+    "home": "Ir para o início",
+    "projects": "Projetos",
+    "about": "Sobre",
+    "contact": "Contato",
+    "openMenu": "Abrir menu de navegação",
+    "closeMenu": "Fechar menu de navegação"
+  },
+  "languageSwitcher": {
+    "label": "Selecionar idioma",
+    "pt": "PT",
+    "en": "EN",
+    "switchToPt": "Ver o site em português",
+    "switchToEn": "Ver o site em inglês"
+  },
+  "hero": {
+    "greeting": "Olá, eu sou",
+    "role": "Desenvolvedor de Software · IA & Machine Learning",
+    "tagline": "Transformo dados e ideias em software confiável — de modelos de machine learning a aplicações web full-stack.",
+    "contactCta": "Vamos conversar",
+    "cvCta": "Baixar currículo",
+    "cvAria": "Baixar currículo de Ryan Alves em PDF (português)"
+  },
+  "projects": {
+    "title": "Projetos",
+    "subtitle": "Uma seleção de trabalhos em desenvolvimento de software, dados e inteligência artificial.",
+    "viewCode": "Ver código",
+    "viewDemo": "Acessar site",
+    "viewPaper": "Ler artigo",
+    "comingSoon": "Em breve",
+    "featured": "Projeto em destaque",
+    "repoAria": "Ver o código de {project} no GitHub",
+    "demoAria": "Acessar o site de {project}",
+    "paperAria": "Ler o artigo publicado de {project}",
+    "mastersTitle": "Projetos do mestrado",
+    "mastersSubtitle": "Repositórios das disciplinas que venho cursando no mestrado em Computação Aplicada (INPE).",
+    "inProgress": "Em andamento"
+  },
+  "about": {
+    "title": "Sobre",
+    "lead": "Desenvolvedor de software com foco em inteligência artificial, machine learning e aplicações web.",
+    "body": "Construo desde modelos de machine learning e pipelines de dados até interfaces modernas em React e Next.js. Com formação em desenvolvimento de software e atuação em Computação Aplicada, uno rigor técnico, código limpo e produtos que resolvem problemas reais.",
+    "techTitle": "Tecnologias principais",
+    "photoAlt": "Retrato profissional de Ryan Alves"
+  },
+  "contact": {
+    "title": "Contato",
+    "body": "Estou aberto a novas oportunidades, colaborações e projetos desafiadores. Se quiser conversar, será um prazer responder.",
+    "emailCta": "Enviar e-mail",
+    "emailAria": "Enviar e-mail para Ryan Alves",
+    "githubAria": "Perfil de Ryan Alves no GitHub",
+    "linkedinAria": "Perfil de Ryan Alves no LinkedIn"
+  },
+  "footer": {
+    "tagline": "Desenvolvido com Next.js e Tailwind CSS.",
+    "rights": "© {year} {name}. Todos os direitos reservados.",
+    "backToTop": "Voltar ao topo"
+  },
+  "common": {
+    "skipToContent": "Pular para o conteúdo"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "description": "A página que você procura não existe ou foi movida.",
+    "back": "Voltar ao início"
+  }
+}

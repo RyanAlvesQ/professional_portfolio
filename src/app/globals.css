@@ -1,26 +1,71 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
+/*
+ * Design tokens as space-separated RGB channels so Tailwind's `/<alpha-value>`
+ * opacity modifiers work. The site commits to a single, cohesive dark theme
+ * (driven by the brand assets); all pairings below clear WCAG AA (>= 4.5:1).
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Palette adopted from The Media Buyer Club brand (deep navy + cyan + orange). */
+  --color-background: 7 11 19; /* #070B13 deep navy-black */
+  --color-surface: 11 17 30; /* #0B111E cards / header */
+  --color-foreground: 242 245 250; /* #F2F5FA near-white  (~18:1 on bg) */
+  --color-muted: 155 168 189; /* #9BA8BD secondary text (~8:1 on bg) */
+  --color-primary: 39 225 248; /* #27E1F8 cyan (brand accent / CTA) */
+  --color-primary-foreground: 7 11 19; /* dark text on cyan */
+  --color-accent: 245 160 50; /* #F5A032 orange (secondary highlight) */
+  --color-border: 28 39 64; /* #1C2740 subtle blue-tinted borders */
+
+  color-scheme: dark;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Selection uses the accent for a branded touch. */
+  ::selection {
+    background-color: rgb(var(--color-primary) / 0.28);
+    color: rgb(var(--color-foreground));
+  }
+
+  /* Visible keyboard focus everywhere. */
+  :focus-visible {
+    outline: none;
+    @apply ring-2 ring-primary ring-offset-2 ring-offset-background rounded-sm;
+  }
+
+  /* Anchored sections clear the fixed header. */
+  section[id] {
+    scroll-margin-top: 6rem;
+  }
+  @media (min-width: 768px) {
+    section[id] {
+      scroll-margin-top: 7rem;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Respect users who prefer reduced motion: kill entrance animations,
+   smooth scroll and transitions. Color/opacity still change, just instantly. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
 }
