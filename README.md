@@ -14,7 +14,7 @@ Bilingual (**pt-BR / en**), statically generated and deployed on Vercel.
   <img alt="next-intl" src="https://img.shields.io/badge/i18n-next--intl-27E1F8">
 </p>
 
-> **Live site:** _add the Vercel URL here after the first deploy_
+> **Live site:** **<https://portfolio-ryan-alves.vercel.app>**
 
 ---
 
