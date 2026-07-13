@@ -14,7 +14,8 @@ const LINK_CLASSES = cn(
 
 /**
  * Sub-section of Projects: repositories for each course of the (ongoing)
- * Applied Computing master's at INPE.
+ * Applied Computing master's at Brazil's National Institute for Space
+ * Research (INPE).
  */
 export function MastersCourses() {
   const t = useTranslations("projects");

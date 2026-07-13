@@ -1,7 +1,8 @@
 import type { Course } from "@/features/projects/types/course";
 
 /**
- * Disciplinas do mestrado em Computação Aplicada (INPE) — em andamento.
+ * Disciplinas do mestrado em Computação Aplicada no Instituto Nacional de
+ * Pesquisas Espaciais (INPE) — em andamento.
  * Cada item aponta para o repositório público da matéria.
  * Basta acrescentar um objeto aqui conforme cursar novas disciplinas.
  */

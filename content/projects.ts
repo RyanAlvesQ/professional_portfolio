@@ -9,8 +9,8 @@ export const PROJECTS: Project[] = [
     id: "sisam",
     title: "SISAM — INPE",
     description: {
-      pt: "Sistema do INPE que integra qualidade do ar e saúde pública: previsão e reanálise de poluentes (PM2.5, PM10, O₃, NO₂, SO₂, CO) por município, com mapas interativos e assistente de IA.",
-      en: "INPE system integrating air quality and public health: forecasting and reanalysis of pollutants (PM2.5, PM10, O₃, NO₂, SO₂, CO) by municipality, with interactive maps and an AI assistant.",
+      pt: "Sistema do Instituto Nacional de Pesquisas Espaciais (INPE) que integra qualidade do ar e saúde pública: previsão e reanálise de poluentes (PM2.5, PM10, O₃, NO₂, SO₂, CO) por município, com mapas interativos e assistente de IA.",
+      en: "System built at Brazil's National Institute for Space Research (INPE), integrating air quality and public health: forecasting and reanalysis of pollutants (PM2.5, PM10, O₃, NO₂, SO₂, CO) by municipality, with interactive maps and an AI assistant.",
     },
     // Ajuste as tecnologias se quiser refletir exatamente a stack interna.
     stack: ["Python", "Machine Learning", "Web GIS", "Data Science"],
