@@ -8,8 +8,9 @@ export const SITE = {
   /** Proper noun — language-neutral, so it lives here rather than in messages. */
   name: "Ryan Alves",
   email: "ryan246.contato@gmail.com",
-  /** Absolute site URL used for metadata / Open Graph / sitemap. Update once deployed. */
-  url: "https://seu-dominio.vercel.app",
+  /** Absolute site URL used for metadata / Open Graph / sitemap.
+   *  Update this if you attach a custom domain. */
+  url: "https://portfolio-ryan-alves.vercel.app",
 } as const;
 
 /** External social profiles. Order is preserved wherever they render. */
