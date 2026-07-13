@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Ryan Alves — Desenvolvedor de Software & IA",
-    "description": "Portfólio de Ryan Alves, desenvolvedor de software com foco em inteligência artificial, machine learning e aplicações web full-stack. Projetos, tecnologias e contato.",
+    "title": "Ryan Alves — Cientista de Dados & Desenvolvedor Full-Stack",
+    "description": "Portfólio de Ryan Alves, cientista de dados com foco em inteligência artificial, machine learning e desenvolvimento full-stack. Projetos, tecnologias e contato.",
     "ogAlt": "Portfólio de Ryan Alves"
   },
   "nav": {
@@ -20,8 +20,7 @@
     "switchToEn": "Ver o site em inglês"
   },
   "hero": {
-    "greeting": "Olá, eu sou",
-    "role": "Desenvolvedor de Software · IA & Machine Learning",
+    "role": "Cientista de Dados | IA & Machine Learning | Desenvolvedor Full-Stack",
     "tagline": "Transformo dados e ideias em software confiável — de modelos de machine learning a aplicações web full-stack.",
     "contactCta": "Vamos conversar",
     "cvCta": "Baixar currículo",
@@ -44,7 +43,7 @@
   },
   "about": {
     "title": "Sobre",
-    "lead": "Desenvolvedor de software com foco em inteligência artificial, machine learning e aplicações web.",
+    "lead": "Cientista de dados com foco em inteligência artificial, machine learning e desenvolvimento full-stack.",
     "body": "Construo desde modelos de machine learning e pipelines de dados até interfaces modernas em React e Next.js. Com formação em desenvolvimento de software e atuação em Computação Aplicada, uno rigor técnico, código limpo e produtos que resolvem problemas reais.",
     "techTitle": "Tecnologias principais",
     "photoAlt": "Retrato profissional de Ryan Alves"

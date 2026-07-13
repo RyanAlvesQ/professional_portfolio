@@ -121,6 +121,25 @@ test.describe("responsiveness", () => {
     });
   }
 
+  // The hero sits inside `overflow-hidden`, so clipped text would NOT show up as
+  // page-level horizontal scroll. Assert the roles fit their own box.
+  for (const width of [320, 375, 768]) {
+    test(`hero roles are not clipped at ${width}px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto("/pt");
+      const roles = page.locator("#hero-roles");
+      await expect(roles).toBeVisible();
+      const { scrollWidth, clientWidth } = await roles.evaluate((el) => ({
+        scrollWidth: el.scrollWidth,
+        clientWidth: el.clientWidth,
+      }));
+      expect(
+        scrollWidth,
+        `roles overflow their container by ${scrollWidth - clientWidth}px`,
+      ).toBeLessThanOrEqual(clientWidth + 1);
+    });
+  }
+
   test("collapses the nav into a menu button on mobile", async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto("/pt");

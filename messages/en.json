@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "title": "Ryan Alves — Software Developer & AI",
-    "description": "Portfolio of Ryan Alves, a software developer focused on artificial intelligence, machine learning and full-stack web applications. Projects, technologies and contact.",
+    "title": "Ryan Alves — Data Scientist & Full-Stack Developer",
+    "description": "Portfolio of Ryan Alves, a data scientist focused on artificial intelligence, machine learning and full-stack development. Projects, technologies and contact.",
     "ogAlt": "Ryan Alves's portfolio"
   },
   "nav": {
@@ -20,8 +20,7 @@
     "switchToEn": "View the site in English"
   },
   "hero": {
-    "greeting": "Hi, I'm",
-    "role": "Software Developer · AI & Machine Learning",
+    "role": "Data Scientist | AI & Machine Learning | Full-Stack Developer",
     "tagline": "I turn data and ideas into reliable software — from machine learning models to full-stack web apps.",
     "contactCta": "Let's talk",
     "cvCta": "Download resume",
@@ -44,7 +43,7 @@
   },
   "about": {
     "title": "About",
-    "lead": "Software developer focused on artificial intelligence, machine learning and web applications.",
+    "lead": "Data scientist focused on artificial intelligence, machine learning and full-stack development.",
     "body": "I build everything from machine learning models and data pipelines to modern interfaces in React and Next.js. With a background in software development and applied computing, I combine technical rigor, clean code and products that solve real problems.",
     "techTitle": "Core technologies",
     "photoAlt": "Professional portrait of Ryan Alves"

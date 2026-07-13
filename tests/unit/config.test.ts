@@ -72,3 +72,16 @@ describe("brand assets", () => {
     });
   }
 });
+
+// Guards the link preview on LinkedIn / WhatsApp / X.
+describe("Open Graph images", () => {
+  for (const locale of LOCALES) {
+    it(`ships og-${locale}.png as a valid PNG`, () => {
+      const file = join(PUBLIC_DIR, `og-${locale}.png`);
+      expect(existsSync(file), `${file} is missing`).toBe(true);
+      expect(statSync(file).size).toBeGreaterThan(0);
+      // PNG magic number: 89 50 4E 47
+      expect(readFileSync(file).subarray(1, 4).toString("latin1")).toBe("PNG");
+    });
+  }
+});

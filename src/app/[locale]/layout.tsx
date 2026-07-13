@@ -62,11 +62,20 @@ export async function generateMetadata({
       siteName: SITE.name,
       title: t("title"),
       description: t("description"),
+      images: [
+        {
+          url: `/og-${activeLocale}.png`,
+          width: 1200,
+          height: 630,
+          alt: t("ogAlt"),
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: t("title"),
       description: t("description"),
+      images: [`/og-${activeLocale}.png`],
     },
   };
 }
