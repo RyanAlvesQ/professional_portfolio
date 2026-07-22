@@ -104,4 +104,14 @@ export const PROJECTS: Project[] = [
     stack: ["Python", "EfficientNet", "TensorFlow", "Deep Learning"],
     repoUrl: "https://github.com/RyanAlvesQ/efficientnet_classification",
   },
+  {
+    id: "medical-insurance",
+    title: "Medical Insurance Analysis",
+    description: {
+      pt: "Análise exploratória de custos de plano de saúde: investiga como fatores como idade, sexo e IMC influenciam o valor anual estimado do seguro.",
+      en: "Exploratory analysis of medical insurance costs: investigates how factors such as age, sex and BMI drive the estimated yearly insurance price.",
+    },
+    stack: ["Python", "Pandas", "Data Analysis"],
+    repoUrl: "https://github.com/RyanAlvesQ/Medical-Insurance-Project",
+  },
 ];

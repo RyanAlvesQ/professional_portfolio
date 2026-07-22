@@ -23,8 +23,8 @@ export const MASTERS_COURSES: Course[] = [
   {
     id: "ciencia-de-dados",
     title: {
-      pt: "Introdução à Ciência de Dados",
-      en: "Introduction to Data Science",
+      pt: "Ciência de Dados",
+      en: "Data Science",
     },
     description: {
       pt: "Análise exploratória, tratamento de dados e visualização aplicados a problemas reais.",
